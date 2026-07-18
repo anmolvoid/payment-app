@@ -1,0 +1,12 @@
+[submodule "transaction-service"]
+	path = transaction-service
+	url = https://github.com/SANTNUKumar1/transaction-service.git
+	branch = main
+[submodule "user-service"]
+	path = user-service
+	url = https://github.com/SANTNUKumar1/user_service.git
+	branch = main
+[submodule "notification-service"]
+	path = notification-service
+	url = https://github.com/SANTNUKumar1/notification-service.git
+	branch = main
