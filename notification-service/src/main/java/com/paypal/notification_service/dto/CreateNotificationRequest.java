@@ -1,9 +1,19 @@
 package com.paypal.notification_service.dto;
 
+import jakarta.validation.constraints.NotBlank;
+import jakarta.validation.constraints.NotNull;
+
 public class CreateNotificationRequest {
+    @NotNull(message = "userId is required")
     private Long userId;
+
+    @NotBlank(message = "title is required")
     private String title;
+
+    @NotBlank(message = "message is required")
     private String message;
+
+    @NotBlank(message = "type is required")
     private String type;
 
     public Long getUserId() { return userId; }
